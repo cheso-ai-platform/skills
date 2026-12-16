@@ -21,7 +21,8 @@ per-site grant in the DSH credential store, so a successful `cheso whoami` does 
 ## Setup and login
 
 `cheso` resolves the target site in order: `--base-url <url>` or `--site cn|global`, then `CHESO_BASE_URL`, then
-the site from the last `cheso login`, falling back to `global` (`cheso.ai`) only when none of those are set. Pass
+the site from the last `cheso login`, falling back to `global` (`cheso.ai`) only when none of those are set.
+`--base-url` and `CHESO_BASE_URL` only accept official Cheso HTTPS sites. Pass
 `--site cn` (for `cheso.qq.com`), `--site global`, or `--base-url <url>` consistently on every `cheso` command only
 when the user specifies a site; otherwise omit them so `cheso` keeps `CHESO_BASE_URL` or the remembered site.
 
