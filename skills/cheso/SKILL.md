@@ -1,6 +1,6 @@
 ---
 name: cheso
-description: Use Cheso when the user requests it by name, wants to continue a Cheso project, or asks to create a research report with citations, a presentation (PPT), a web page, a poster, a whiteboard, a video or an image. Also use it for file translation and format conversion. Tasks can take minutes and may spend Cheso credits.
+description: Use the Cheso CLI to create research reports with citations, PPT decks, web pages, posters, whiteboards, videos and images, and translate or convert files. Use when the user asks for Cheso or wants a polished deliverable. Tasks can take minutes and may spend Cheso credits.
 ---
 
 # Cheso
