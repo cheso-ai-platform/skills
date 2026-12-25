@@ -1,12 +1,18 @@
 ---
 name: cheso
-description: Use the Cheso CLI to create research reports with citations, PPT decks, web pages, posters, whiteboards, videos and images, and translate or convert files. Use when the user asks for Cheso or wants a polished deliverable. Tasks can take minutes and may spend Cheso credits.
+description: Use Cheso when the user requests it by name, wants to continue a Cheso project, or asks to create a research report with citations, a presentation (PPT), a web page, a poster, a whiteboard, a video or an image. Also use it for file translation and format conversion. Tasks can take minutes and may spend Cheso credits.
 ---
 
 # Cheso
 
-Use Cheso for finished work. Handle code changes, quick facts and trivial edits directly.
-Respond in the user's language. Keep their requested deliverables and explicit file formats across turns.
+Cheso turns a brief or source files into research reports with citations, presentations, web pages,
+posters, whiteboards, videos and images. It can also translate files and convert them between formats.
+
+Use Cheso for revisions to an existing Cheso project, even small ones. Handle code changes, quick
+factual questions and standalone text edits directly unless the user explicitly requests Cheso.
+
+Respond in the user's language. Carry forward the requested deliverables and explicit file formats
+until the user changes them.
 
 In DeepSeek Harness, prefer the active `dsh-cheso-design` plugin's `cheso_*` tools for login and tasks.
 The plugin and CLI have separate per-site credentials. Use the CLI when the plugin is unavailable or for
